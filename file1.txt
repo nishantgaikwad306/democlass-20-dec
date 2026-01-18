@@ -1,0 +1,4 @@
+hello PWskills this our first git learning class 
+we are learning concept like:
+repo-
+commit/PR/Push/Pull/Fetch
